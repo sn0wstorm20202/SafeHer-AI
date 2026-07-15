@@ -1,0 +1,14 @@
+gradio==5.9.1
+fastapi
+uvicorn
+pydantic
+pandas
+numpy
+scikit-learn
+lightgbm
+shap
+geopandas
+joblib
+google-generativeai
+python-dotenv
+requests

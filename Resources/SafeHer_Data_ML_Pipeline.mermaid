@@ -1,0 +1,21 @@
+flowchart LR
+    A["Historical crime panel<br/>NCRB/Kaggle, state-district"] --> E["Feature Engineering"]
+    B["KMC Ward + Police<br/>boundary geometry"] --> E
+    C["Lighting / CCTV<br/>proxy score"] --> E
+    D["Weather + festival<br/>calendar flags"] --> E
+    G["Community reports"] --> E
+
+    E --> H{"Hurdle model<br/>P(zero) + ZINB count"}
+    H -->|"P(no incident)"| I["Risk parameters<br/>pi, r, p"]
+    H -->|"E(count given nonzero)"| I
+
+    I --> J["WSI engine<br/>weighted geometric mean"]
+    I --> K["SHAP value computation"]
+
+    J --> L["WSI score 0-100<br/>per ward"]
+    K --> M["Feature attribution<br/>per prediction"]
+
+    L --> N["Dashboards"]
+    M --> N
+
+    G -.->|"nightly retrain batch"| E

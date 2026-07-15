@@ -1,0 +1,16 @@
+.git
+.claude
+.agents
+.codex
+frontend
+Resources
+docs
+deploy
+__pycache__
+*.py[cod]
+.env
+backend/.env
+backend/venv
+backend/**/__pycache__
+backend/**/*.py[cod]
+*.md

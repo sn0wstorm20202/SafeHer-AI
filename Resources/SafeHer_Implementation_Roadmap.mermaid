@@ -1,0 +1,32 @@
+gantt
+    title SafeHer AI - Predictive Analytics Module Roadmap (Track A)
+    dateFormat YYYY-MM-DD
+    axisFormat %d %b
+
+    section Phase 0 - Setup
+    Repo and HF Space scaffold        :p0a, 2026-07-14, 2d
+    Data sourcing and boundary files  :p0b, after p0a, 2d
+
+    section Phase 1 - Data and Features
+    Synthetic and proxy data build    :p1a, after p0b, 3d
+    GeoPandas spatial join            :p1b, after p1a, 2d
+    Feature engineering               :p1c, after p1b, 2d
+
+    section Phase 2 - Modeling
+    Baseline hurdle or ZINB model     :p2a, after p1c, 3d
+    WSI weighted engine               :p2c, after p1c, 3d
+    SHAP integration                  :p2d, after p2a, 2d
+
+    section Phase 3 - Dashboards
+    Forecast dashboard                :p3a, after p2a, 3d
+    WSI dashboard with Folium map     :p3b, after p2c, 3d
+    XAI dashboard                     :p3c, after p2d, 3d
+
+    section Phase 4 - AI Assistant
+    LLM wrapper and Pydantic schema   :p4a, after p3a, 2d
+    Fallback and confidence gating    :p4b, after p4a, 2d
+
+    section Phase 5 - Deploy and Polish
+    HF Spaces Docker deployment       :p5a, after p3c, 1d
+    End to end testing                :p5b, after p4b, 2d
+    Demo script and pitch polish      :p5c, after p5b, 2d

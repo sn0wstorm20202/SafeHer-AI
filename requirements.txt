@@ -1,0 +1,17 @@
+streamlit
+streamlit-folium
+folium
+geopandas
+pandas
+numpy
+scikit-learn
+lightgbm
+statsmodels
+shap
+fastapi
+uvicorn
+pydantic
+google-generativeai
+python-dotenv
+requests
+gradio
